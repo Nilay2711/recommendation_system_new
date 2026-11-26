@@ -16,4 +16,4 @@ pip install -r requirements.txt
 streamlit run app.py
 
 ## Deployed app
-(add your Render link here after Task 8)
+https://recommendation-system-new-t1zj.onrender.com/
